@@ -8,7 +8,7 @@ import java.sql.Statement;
 
 public class Main {
 	public static void main(String[] args) {
-		ShopLogger.getLogger().info("Diesel Repair Shop application started. ");
+		ShopLogger.getLogger().info("Diesel Repair Shop Management System started successfully. ");
 		Scanner input = new Scanner(System.in);
 		int choice = 0;
 		
@@ -16,7 +16,7 @@ public class Main {
 		//the menu repeats until the user chooses Exit
 		while (choice !=6) {
 			System.out.println("\n===============================");
-			System.out.println("Diesel Repair Shop Management");
+			System.out.println("DIESEL REPAIR SHOP MANAGEMENT SYSTEM");
 			System.out.println("===============================");
 			System.out.println("1. View Customers");
 			System.out.println("2. View Vehicles");
@@ -25,7 +25,7 @@ public class Main {
 			System.out.println("5. View Inventory");
 			System.out.println("6. Exit");
 			System.out.println("===============================");
-			System.out.println("Enter Your Choice: ");
+			System.out.println("Please select an option (1-6): ");
 			
 			//validate input before processing menu options.
 			if (!input.hasNextInt()) {
